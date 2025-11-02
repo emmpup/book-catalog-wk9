@@ -1,0 +1,147 @@
+.mangage-loans {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    background-color: #dad7cd;
+}
+
+.mangage-loans header {
+    padding: 1.5em;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.mangage-loans header h2 {
+    margin: 0;
+    font-size: 1.8em;
+}
+
+.mangage-loans header button {
+    width: auto;
+    padding: 0.5em 1.5em;
+}
+
+.mangage-loans main {
+    flex: 1;
+    overflow-y: auto;
+    padding: 2em;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2em;
+}
+
+/* Form styling */
+.mangage-loans form {
+    background-color: #a3b18a;
+    padding: 2em;
+    border-radius: 8px;
+    border: 4px solid #344e41;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    max-width: 500px;
+}
+
+.mangage-loans label {
+    display: block;
+    font-weight: bold;
+    color: #344e41;
+    margin-top: 1em;
+    margin-bottom: 0.5em;
+    font-size: 1em;
+}
+
+.mangage-loans input,
+.mangage-loans select {
+    width: 100%;
+    padding: 0.75em;
+    border: 2px solid #344e41;
+    border-radius: 5px;
+    background-color: #f5f5f5;
+    font-size: 1em;
+    box-sizing: border-box;
+}
+
+.mangage-loans input:focus,
+.mangage-loans select:focus {
+    outline: none;
+    border: 2px solid black;
+}
+
+.mangage-loans input::placeholder {
+    color: #555;
+}
+
+/* Loaned books section */
+.loaned-books {
+    background-color: #a3b18a;
+    padding: 2em;
+    border-radius: 8px;
+    border: 4px solid #344e41;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+}
+
+.loaned-books h3 {
+    margin-top: 0;
+    color: #344e41;
+    font-size: 1.3em;
+}
+
+.loaned-books-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+
+.loaned-book {
+    background-color: #d4e8d4;
+    padding: 1.5em;
+    border-left: 4px solid #588157;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.loaned-book p {
+    margin: 0.5em 0;
+    color: #344e41;
+}
+
+.loaned-book p:first-child {
+    margin-top: 0;
+}
+
+.loaned-book p:last-child {
+    margin-bottom: 0;
+}
+
+/* Button styling */
+.mangage-loans button {
+    margin-top: 1.5em;
+    width: 100%;
+    padding: 0.75em;
+    font-size: 1em;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Message styling */
+.mangage-loans main > p {
+    grid-column: 1 / -1;
+    text-align: center;
+    font-size: 1.2em;
+    color: #344e41;
+    padding: 2em;
+    background-color: #a3b18a;
+    border: 4px solid #344e41;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Responsive design */
+@media (max-width: 1024px) {
+    .mangage-loans main {
+        grid-template-columns: 1fr;
+    }
+}

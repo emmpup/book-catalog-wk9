@@ -1,0 +1,79 @@
+.container {
+    position: relative;
+    width: 200px;
+    height: 300px;
+    background-color: #a3b18a;
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: 0.4s;
+    cursor: pointer;
+}
+
+.container:hover {
+    box-shadow: rgba(58, 90, 64) 0px 5px 15px;
+}
+
+.container-selected {
+    background-color: #838d73;
+}
+
+.loaned {
+    background-color: #3a5a40;
+    color: white;
+    padding: 0.5em 0.75em;
+    font-size: 1em;
+    font-weight: bold;
+    text-align: center;
+}
+
+.image {
+    object-fit: cover;
+    width: 100%;
+    min-height: 0;
+    height: auto;
+    display: block;
+    flex-grow: 1;
+}
+
+.author {
+    font-size: 1.2em;
+    background-color: #588157;
+    text-align: center;
+    padding: 0.5em;
+    margin: 0;
+    flex-shrink: 0;
+    color: #1b1b1e;
+}
+
+.author p,
+.author h4 {
+    margin: 0;
+}
+
+.link {
+    display: block;
+    text-decoration: none;
+    background-color: #344e41;
+    padding: 0.5em;
+    text-align: center;
+    flex-shrink: 0;
+    color: white;
+}
+
+.link:hover {
+    background-color: #588157;
+    color: #1b1b1e;
+    transition: 0.3s;
+}
+
+.delete-btn {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background-color: lightcoral;
+    border: none;
+    padding: 0.5em;
+    cursor: pointer;
+}
